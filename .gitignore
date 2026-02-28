@@ -1,2 +1,7 @@
 **/node_modules
 **/target
+
+# Node modules
+bun.lockb
+package-lock.json
+yarn.lock
